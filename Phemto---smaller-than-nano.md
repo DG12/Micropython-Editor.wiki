@@ -4,4 +4,6 @@ Viewing files on the target FLASH filesystem either source or a data file usuall
 
 Phemto runs on the target system and allows viewing and modifying files directly on the flash file system.
 
+I started by cloning the most recent repository from GitHub by Robert-hh.
+
 
